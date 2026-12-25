@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Home | BCPerioConnect{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">PERIODONTAL & DENTAL CARE</p>
+    <h1>Connected care.<br><span>Healthier smiles.</span></h1>
+    <p class="lead">A central portal to coordinate appointments, treatment information, patient records and dentist referrals.</p>
+    <div class="actions">
+      <a class="button primary" href="{% url 'accounts:register' %}">Create patient account</a>
+      <a class="button secondary" href="{% url 'appointments:request' %}">Request appointment</a>
+    </div>
+  </div>
+  <div class="hero-panel">
+    <div class="tooth-mark">✦</div>
+    <h2>BC PerioConnect Clinic</h2>
+    <p>Periodontal and dental care coordination</p>
+    <hr>
+    <p><strong>Clinic hours</strong><br>Monday – Saturday · 9:00 AM – 6:00 PM</p>
+    <p><strong>Contact</strong><br>Replace with clinic phone and email</p>
+  </div>
+</section>
+<section class="section">
+  <p class="eyebrow">PORTAL FEATURES</p>
+  <h2>One place for clinic coordination</h2>
+  <div class="feature-grid">
+    <article class="feature"><span>01</span><h3>Appointments</h3><p>Submit appointment requests and track their status.</p></article>
+    <article class="feature"><span>02</span><h3>Treatments</h3><p>View the clinic's available treatment information.</p></article>
+    <article class="feature"><span>03</span><h3>Patient records</h3><p>Provide a foundation for secure clinical record management.</p></article>
+    <article class="feature"><span>04</span><h3>Dentist referrals</h3><p>Organise incoming referrals and supporting documents.</p></article>
+  </div>
+</section>
+{% endblock %}

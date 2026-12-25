@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block title %}Treatments | BCPerioConnect{% endblock %}
+{% block content %}
+<section class="section">
+  <p class="eyebrow">CLINIC SERVICES</p><h1>Available treatments</h1>
+  <div class="feature-grid">
+    {% for treatment in treatments %}
+      <article class="feature"><h3>{{ treatment.name }}</h3><p>{{ treatment.description|default:"Contact the clinic for more information." }}</p><small>Approx. {{ treatment.duration_minutes }} minutes</small></article>
+    {% empty %}
+      <p>Treatment information will be added by clinic administration.</p>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Patient Registration | BCPerioConnect{% endblock %}
+{% block content %}
+<section class="form-wrap">
+  <p class="eyebrow">NEW PATIENT</p><h1>Create your account</h1>
+  <form method="post" class="form-card">{% csrf_token %}
+    {{ form.as_p }}
+    <button class="button primary" type="submit">Register</button>
+  </form>
+</section>
+{% endblock %}
