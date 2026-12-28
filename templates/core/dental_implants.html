@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block title %}Dental Implants | BCPerioConnect{% endblock %}
+{% block content %}
+<section class="page-hero"><p class="eyebrow">BCPERIOCONNECT</p><h1>Dental Implants</h1><p class="lead">A general introduction to implant-supported tooth replacement.</p></section>
+<section class="content-section"><article class="content-card"><h2>Overview</h2><p>A dental implant is a treatment option that may be considered to replace a missing tooth. Suitability depends on factors such as oral health, bone condition, medical history and an individual clinical assessment.</p><h2>Typical treatment stages</h2><p>Consultation and assessment; planning and discussion of options; implant placement if appropriate; healing and restoration; ongoing maintenance. Not every patient is suitable, and treatment outcomes vary.</p><div class="actions"><a class="button primary" href="{% url 'appointments:request' %}">Request an appointment</a><a class="button secondary" href="{% url 'core:contact' %}">Contact the clinic</a></div></article><aside class="info-card"><p class="eyebrow">PATIENT SUPPORT</p><h3>Need more information?</h3><p>Contact the clinic team to confirm services, availability and patient instructions.</p><a href="{% url 'core:patient_information' %}">Patient information →</a></aside></section>
+{% endblock %}

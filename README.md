@@ -73,3 +73,7 @@ git remote add origin https://github.com/YOUR-USERNAME/BCPerioConnect.git
 git push -u origin main
 ```
 Before pushing, check `git status` and confirm `.env`, database files, and `media/` are not tracked. Never commit real patient data or production secrets.
+
+
+## Week 2 — Public website
+See `docs/WEEK2_PUBLIC_WEBSITE.md` for the public pages added, clinic approval items and manual test checklist. Public page copy contains placeholders because clinic-approved details and images were not included in the supplied archive.

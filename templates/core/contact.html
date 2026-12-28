@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block title %}Contact | BCPerioConnect{% endblock %}
+{% block content %}
+<section class="page-hero"><p class="eyebrow">GET IN TOUCH</p><h1>Contact the clinic</h1><p class="lead">Please use the clinic’s confirmed contact details to ask a question or enquire about an appointment.</p></section>
+<section class="content-section"><article class="content-card"><h2>Clinic contact details</h2><p><strong>Clinic name:</strong> BC PerioConnect Dental & Periodontal Clinic (working name)</p><p><strong>Address:</strong> To be supplied by the clinic</p><p><strong>Phone:</strong> To be supplied by the clinic</p><p><strong>Email:</strong> To be supplied by the clinic</p><p><strong>Opening hours:</strong> To be confirmed by the clinic</p><p class="notice">Replace all placeholder details with clinic-approved information before publishing this website.</p><div class="actions"><a class="button primary" href="{% url 'appointments:request' %}">Request an appointment</a></div></article><aside class="info-card"><p class="eyebrow">VISIT PREPARATION</p><h3>Before your visit</h3><p>Review the patient information page and bring any records requested by the clinic.</p><a href="{% url 'core:patient_information' %}">Patient information →</a></aside></section>
+{% endblock %}
